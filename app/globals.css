@@ -1,0 +1,31 @@
+/* app/globals.css */
+
+/* 1. Load Tailwind config JS/TS (HARUS di paling atas) */
+@config "../tailwind.config.ts";
+
+/* 2. Import Tailwind v4 */
+@import "tailwindcss";
+
+/* 3. Style global project */
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-slate-950 text-slate-100 antialiased;
+}
+
+/* Scrollbar premium opsional */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #020617;
+}
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #4b5563;
+}
